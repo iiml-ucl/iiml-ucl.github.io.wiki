@@ -1,0 +1,1 @@
+If you would like to join our Slack, please contact Martin Ferianc at martin.ferianc.19@ucl.ac.uk, or any other member and they can send you an invite link right away. 
